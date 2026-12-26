@@ -1,0 +1,276 @@
+[
+  {
+  "id": "pixel-art-web-studio",
+  "featured": true,
+  "category": "Full-Stack Web",
+  "repo_url": "https://github.com/Jager-02/pixel_art_web_studio",
+  "demo_url": "https://ipcart-studio.onrender.com",
+  "image": "img/PixelArt.png",
+  "technologies": ["Python", "Django", "HTML", "CSS", "JavaScript", "Docker", "XML", "Render"],
+  "es": {
+    "title": "Pixel Art Web Studio",
+    "short_description": "Aplicación web full-stack en Python y Django para crear, editar y gestionar galerías de pixel art con soporte de archivos XML, matriz dispersa y despliegue en Docker/Render.",
+    "description": "Evolución web de Pixel Art Data Studio construida con arquitectura separada Backend/Frontend. El backend en Python implementa una matriz dispersa propia y controladores para gestionar usuarios e imágenes almacenadas en XML, mientras que el frontend en Django ofrece vistas por rol (administrador y usuario), carga masiva XML, editor/creador visual, galería, estadísticas y configuración lista para despliegue en contenedor Docker y Render.",
+    "highlights": [
+      "Arquitectura full-stack desacoplada con backend de lógica propia (matriz dispersa y controladores XML) y frontend web en Django con vistas por rol.",
+      "Funcionalidades completas de usuario y administrador: galería, creación/edición de pixel art, carga masiva XML, estadísticas y sección de ayuda.",
+      "Contenerización y despliegue listos para producción con Dockerfile, start.sh y configuración de render.yaml."
+    ]
+  },
+  "en": {
+    "title": "Pixel Art Web Studio",
+    "short_description": "Full-stack Python and Django web application to create, edit, and manage pixel art galleries with XML ingestion, a custom sparse matrix, and Docker/Render deployment.",
+    "description": "Web evolution of Pixel Art Data Studio built with a separated Backend/Frontend architecture. The Python backend implements a custom sparse matrix and controllers to manage users and images persisted in XML, while the Django frontend delivers role-based views (admin and user), bulk XML uploads, visual creation/editing, galleries, statistics, and production-ready Docker and Render deployment configuration.",
+    "highlights": [
+      "Decoupled full-stack architecture pairing a custom Python backend (sparse matrix and XML controllers) with a role-based Django web frontend.",
+      "End-to-end user and admin workflows: gallery browsing, pixel art creation/editing, bulk XML upload, statistics, and built-in help pages.",
+      "Production-ready containerization and deployment setup via Dockerfile, start.sh, and render.yaml."
+    ]
+  }
+},
+  {
+  "id": "pixel-art-data-studio",
+  "featured": false,
+  "category": "Desktop & Data Structures",
+  "repo_url": "https://github.com/Jager-02/pixel_art_data_studio",
+  "technologies": ["Python", "XML", "Graphviz", "Sparse Matrix", "Data Structures", "GUI"],
+  "es": {
+    "title": "Pixel Art Data Studio",
+    "short_description": "Aplicación de escritorio en Python con interfaces por rol para gestionar artistas, solicitantes e imágenes en pixel art usando estructuras de datos desde cero y matriz dispersa.",
+    "description": "Sistema desarrollado en Python que procesa archivos XML de artistas, solicitantes e imágenes pixel art, gestionando el flujo de solicitudes y renderizado visual mediante estructuras de datos implementadas desde cero (lista simple, lista doble, lista circular, lista doblemente circular, pila, cola y matriz dispersa) y generación automática de reportes gráficos con Graphviz (.dot, .png, .svg).",
+    "highlights": [
+      "Implementación desde cero en Python de 7 estructuras de datos: lista simple, lista doble, circular, doblemente circular, pila, cola y matriz dispersa.",
+      "Interfaces gráficas separadas por rol (administrador, artista, solicitante y usuario) con carga de datos desde archivos XML.",
+      "Generación automatizada de reportes visuales en Graphviz (.dot, .png, .svg, .jpg) para inspeccionar el estado interno de cada estructura."
+    ]
+  },
+  "en": {
+    "title": "Pixel Art Data Studio",
+    "short_description": "Python desktop application with role-based interfaces to manage pixel art artists, requesters, and images using custom data structures and a sparse matrix.",
+    "description": "Python system that parses XML files for artists, requesters, and pixel art images, managing request workflows and visual rendering through data structures built from scratch (singly linked, doubly linked, circular, doubly circular lists, stack, queue, and sparse matrix) along with automated Graphviz visual reports (.dot, .png, .svg).",
+    "highlights": [
+      "From-scratch Python implementation of 7 data structures: singly linked, doubly linked, circular, doubly circular lists, stack, queue, and sparse matrix.",
+      "Role-based graphical interfaces (admin, artist, requester, and user) backed by XML data ingestion.",
+      "Automated Graphviz report generation (.dot, .png, .svg, .jpg) to inspect the internal state of each structure."
+    ]
+  }
+},
+  {
+  "id": "champions-league-predictor",
+  "featured": true,
+  "category": "Data Science & Machine Learning",
+  "repo_url": "https://github.com/Jager-02/champions-league-predictor-2026-27",
+  "demo_url": "https://ucl-predictor-2026-27.streamlit.app/",
+  "image": "img/champions.jpeg",
+  "technologies": ["Python", "Streamlit", "pandas", "scikit-learn", "joblib", "Parquet", "API-Football"],
+  "es": {
+    "title": "Champions League Predictor 2026/27",
+    "short_description": "Pipeline de ingeniería de datos y machine learning en Python con dashboard en Streamlit para predecir partidos y simular probabilidades de Top 8 en la UEFA Champions League.",
+    "description": "Sistema completo de analítica deportiva que extrae y unifica datos de API-Football, UEFA y Kaggle (temporadas 2024/25 a 2026/27). Construye variables pre-partido (rating Elo, forma reciente de últimos 5 partidos y metadatos enriquecidos), entrena un modelo estadístico de Poisson evaluado en holdout, ejecuta simulaciones para calcular la probabilidad de clasificar al Top 8 y presenta los resultados en una aplicación interactiva con Streamlit.",
+    "highlights": [
+      "Pipeline ETL reproducible multi-fuente (API-Football, UEFA y Kaggle) con limpieza, deduplicación, mapeo de IDs de equipos y almacenamiento en CSV/Parquet.",
+      "Ingeniería de características pre-partido (sistema Elo, forma reciente y métricas de jornada) junto con entrenamiento y validación en holdout de un modelo de Poisson (joblib).",
+      "Simulador de clasificación Top 8 y dashboard interactivo en Streamlit con scripts de actualización automática para la temporada 2026/27."
+    ]
+  },
+  "en": {
+    "title": "Champions League Predictor 2026/27",
+    "short_description": "End-to-end Python data engineering and ML pipeline with a Streamlit dashboard to predict UEFA Champions League matches and simulate Top 8 qualification odds.",
+    "description": "Sports analytics system that ingests and unifies data from API-Football, UEFA, and Kaggle across the 2024/25 to 2026/27 seasons. It engineers pre-match features (Elo ratings, last-5 form, and enriched match metadata), trains a Poisson statistical model evaluated on a holdout season, runs Top 8 qualification simulations, and serves interactive predictions through a Streamlit web app.",
+    "highlights": [
+      "Reproducible multi-source ETL pipeline (API-Football, UEFA, Kaggle) with deduplication, team ID mapping, and CSV/Parquet storage.",
+      "Pre-match feature engineering (Elo rating state, recent form, and matchday metadata) paired with holdout-validated Poisson modeling (joblib).",
+      "Top 8 qualification simulator and interactive Streamlit dashboard with automated prediction update workflows for the 2026/27 season."
+    ]
+  }
+},
+  {
+  "id": "golampi-compiler",
+  "featured": true,
+  "category": "Compilers & Systems",
+  "repo_url": "https://github.com/Jager-02/golampi_compiler",
+  "technologies": ["PHP", "ANTLR 4.13.2", "ARM64 Assembly", "Composer", "HTML", "CSS", "JavaScript"],
+  "es": {
+    "title": "Golampi Compiler (ARM64)",
+    "short_description": "Compilador completo para Golampi (inspirado en Go) que traduce código fuente a ensamblador ARM64, con interfaz web respaldada por una API en PHP.",
+    "description": "Evolución del intérprete de Golampi que implementa un pipeline completo de compilación: análisis léxico y sintáctico con ANTLR 4.13.2, análisis semántico con tabla de símbolos y ámbitos, y generación directa de código ensamblador ARM64. Incluye una interfaz web conectada a una API en PHP para compilar y visualizar salidas, además de documentación técnica y suite de pruebas progresivas.",
+    "highlights": [
+      "Pipeline de compilación completo y modular (Lexer/Parser → Semántico → Codegen ARM64) aplicando el patrón Visitor.",
+      "Traducción de expresiones, control de flujo, funciones y arreglos 1D/N-dimensionales a ensamblador ARM64 real.",
+      "Manejo de errores desacoplado con listeners personalizados en ANTLR4 e interfaz web integrada vía API en PHP."
+    ]
+  },
+  "en": {
+    "title": "Golampi Compiler (ARM64)",
+    "short_description": "Full compiler for Golampi (Go-inspired language) targeting ARM64 assembly, complete with a web interface backed by a PHP API.",
+    "description": "Evolution of the Golampi interpreter implementing a full compilation pipeline: lexical and syntactic analysis with ANTLR 4.13.2, semantic analysis with symbol table and scoping, and direct ARM64 assembly code generation. It includes a web frontend connected to a PHP API for compiling and inspecting outputs, along with technical documentation and a progressive test suite.",
+    "highlights": [
+      "Complete, modular compilation pipeline (Lexer/Parser → Semantic → ARM64 Codegen) built with the Visitor pattern.",
+      "Low-level ARM64 assembly translation for expressions, control flow, functions, and 1D/N-dimensional arrays.",
+      "Decoupled error handling via custom ANTLR4 listeners and an integrated web interface powered by a PHP API."
+    ]
+  }
+},
+  {
+  "id": "email-sender",
+  "featured": false,
+  "category": "Automation & Scripting",
+  "repo_url": "https://github.com/Jager-02/email_sender",
+  "technologies": ["Python", "pandas", "openpyxl", "tkinter", "smtplib", "python-dotenv", "HTML"],
+  "es": {
+    "title": "Notificador Académico Automatizado",
+    "short_description": "Aplicación en Python (CLI y GUI) que procesa reportes de tareas en Excel, cruza datos con JSON y envía correos HTML consolidados por estudiante mediante SMTP.",
+    "description": "Sistema de automatización desarrollado para optimizar la comunicación con padres de familia en el Colegio Mesoamericano. Lee múltiples registros de tareas pendientes desde Excel, agrupa las actividades de distintos cursos por estudiante usando pandas, cruza los contactos con una base local en JSON y envía un único correo HTML estructurado por alumno vía SMTP con TLS y credenciales protegidas en variables de entorno (.env).",
+    "highlights": [
+      "Procesamiento y agrupación estricta de datos multi-curso con pandas para evitar correos duplicados.",
+      "Doble modo de ejecución: interfaz gráfica multiplataforma con tkinter (vista previa y logs en tiempo real) y modo terminal para automatización/cron.",
+      "Manejo seguro de credenciales con python-dotenv y tolerancia a fallos (try-except) para no interrumpir el envío masivo."
+    ]
+  },
+  "en": {
+    "title": "Automated Academic Email Notifier",
+    "short_description": "Python application (CLI & GUI) that processes Excel assignment reports, cross-references JSON contacts, and sends consolidated HTML emails per student via SMTP.",
+    "description": "Automation tool built to streamline parent communication at Colegio Mesoamericano. It reads pending assignment records from Excel, groups tasks across multiple courses per student using pandas, matches contacts against a local JSON database, and sends a single structured HTML email per student via SMTP with TLS and .env credential management.",
+    "highlights": [
+      "Strict multi-course data grouping with pandas to send a single consolidated email per student.",
+      "Dual execution modes: cross-platform tkinter GUI (with live preview and color-coded logs) and CLI mode for cron/Task Scheduler automation.",
+      "Secure SMTP credential handling via python-dotenv and fault-tolerant error logging during bulk dispatches."
+    ]
+  }
+},
+  {
+  "id": "golampi-interpreter",
+  "featured": true,
+  "category": "Compilers & Web IDE",
+  "repo_url": "https://github.com/Jager-02/golampi_interpreter",
+  "technologies": ["PHP", "ANTLR4", "Composer", "HTML/JS", "REST API", "Compilers"],
+  "es": {
+    "title": "Golampi — Intérprete y Web IDE",
+    "short_description": "Intérprete completo para un lenguaje basado en Go, desarrollado en PHP y ANTLR4, integrado con una interfaz Web IDE para edición, ejecución y reporte de errores.",
+    "description": "Sistema de interpretación de un lenguaje tipado inspirado en Go (Golampi). Utiliza ANTLR4 para el análisis léxico y sintáctico, y un patrón Visitor en PHP orientado a objetos para manejar entornos, tabla de símbolos, arreglos, structs, punteros, funciones embebidas y control de flujo. Todo se expone a través de una API en PHP (`api.php`) consumida por un editor web (`index.html`).",
+    "highlights": [
+      "Gramática formal definida en ANTLR4 (Golampi.g4) con runtime de PHP gestionado vía Composer.",
+      "Soporte para structs, punteros (dirección y desreferencia), arreglos, recursividad, break/continue/return y funciones nativas.",
+      "Interfaz Web IDE propia conectada a un backend en PHP con reportes visuales de errores semánticos y tabla de símbolos."
+    ]
+  },
+  "en": {
+    "title": "Golampi — Interpreter & Web IDE",
+    "short_description": "Full interpreter for a Go-inspired language built with PHP and ANTLR4, featuring an integrated Web IDE for code editing, execution, and error reporting.",
+    "description": "Interpretation system for a statically typed Go-inspired language (Golampi). It uses ANTLR4 for lexical and syntactic analysis, along with an object-oriented PHP Visitor pattern to handle environments, symbol tables, arrays, structs, pointers, built-in functions, and control flow. Exposed via a PHP API (`api.php`) connected to a web editor (`index.html`).",
+    "highlights": [
+      "Formal grammar defined in ANTLR4 (Golampi.g4) using the PHP runtime managed via Composer.",
+      "Full support for structs, pointers (address-of & dereference), arrays, recursion, break/continue/return, and native functions.",
+      "Custom Web IDE interface connected to a PHP backend with visual semantic error and symbol table reports."
+    ]
+  }
+},
+  {
+  "id": "ast-visitor-interpreter",
+  "featured": false,
+  "category": "Compilers & Algorithms",
+  "repo_url": "https://github.com/Jager-02/olc1-202006625-p1",
+  "technologies": ["Python", "PLY (Lex/Yacc)", "AST", "Visitor Pattern", "Compilers"],
+  "es": {
+    "title": "Intérprete con AST y Patrón Visitor (PLY)",
+    "short_description": "Intérprete en Python construido con PLY que genera un Árbol de Sintaxis Abstracta (AST) y utiliza el patrón de diseño Visitor para ejecutar e imprimir código.",
+    "description": "Proyecto de compiladores desarrollado en Python utilizando PLY (Python Lex-Yacc). Implementa las fases de análisis léxico y sintáctico para construir un Árbol de Sintaxis Abstracta (AST) y desacopla la lógica de ejecución y visualización mediante dos implementaciones del patrón Visitor (ejecución e impresión del árbol).",
+    "highlights": [
+      "Análisis léxico y sintáctico automatizado con PLY (lex/yacc) y tabla de estados LALR.",
+      "Construcción modular de un Árbol de Sintaxis Abstracta (nodoAST.py).",
+      "Separación de responsabilidades mediante el patrón Visitor para ejecución e inspección del AST."
+    ]
+  },
+  "en": {
+    "title": "AST & Visitor Pattern Interpreter (PLY)",
+    "short_description": "Python-based interpreter built with PLY that constructs an Abstract Syntax Tree (AST) and uses the Visitor design pattern for execution and traversal.",
+    "description": "Compilers project built in Python using PLY (Python Lex-Yacc). It implements lexical and syntactic analysis phases to build an Abstract Syntax Tree (AST) and decouples execution and visualization logic through two Visitor pattern implementations (execution and tree printing).",
+    "highlights": [
+      "Automated lexical and syntactic analysis using PLY (lex/yacc) with LALR state tables.",
+      "Modular construction of an Abstract Syntax Tree (nodoAST.py).",
+      "Clean separation of concerns via the Visitor pattern for AST execution and inspection."
+    ]
+  }
+},
+{
+  "id": "autogestpro",
+  "featured": true,
+  "category": "Desktop Apps & Data Structures",
+  "repo_url": "https://github.com/Jager-02/autogestpro",
+  "technologies": ["C#", ".NET", "GTK#", "JSON", "Graphviz", "Data Structures", "Blockchain"],
+  "es": {
+    "title": "AutoGestPro — Sistema de Gestión para Taller Mecánico",
+    "short_description": "Aplicación de escritorio en C# (.NET + GTK#) desarrollada en 3 fases para la gestión integral de un taller automotriz, impulsada por estructuras de datos avanzadas y Blockchain implementadas desde cero.",
+    "description": "Sistema multi-fase para administrar usuarios, vehículos, repuestos, servicios y facturación. Evoluciona desde estructuras lineales y matriz dispersa (Fase 1), pasando por árboles binarios, AVL y B (Fase 2), hasta integrar una Blockchain propia y grafos de relación (Fase 3), todo con interfaz gráfica, carga masiva en JSON y reportes con Graphviz.",
+    "highlights": [
+      "Implementación desde cero en C# de listas, pilas, colas, matriz dispersa, árboles (BST, AVL, B) y Blockchain.",
+      "Interfaz gráfica de escritorio con autenticación por roles (Admin y Usuario) y carga masiva de datos desde JSON.",
+      "Generación automática de reportes visuales de las estructuras de datos mediante Graphviz."
+    ]
+  },
+  "en": {
+    "title": "AutoGestPro — Automotive Workshop Management System",
+    "short_description": "A 3-phase C# (.NET + GTK#) desktop application for end-to-end auto workshop management, powered by custom data structures and a from-scratch Blockchain.",
+    "description": "Multi-phase system to manage users, vehicles, spare parts, services, and billing. Evolves from linear structures and sparse matrices (Phase 1), to BST, AVL, and B-Trees (Phase 2), and finally integrates a custom Blockchain and relationship graphs (Phase 3), featuring a GUI, JSON bulk loading, and Graphviz reports.",
+    "highlights": [
+      "From-scratch C# implementations of lists, stacks, queues, sparse matrix, trees (BST, AVL, B), and Blockchain.",
+      "Desktop GUI with role-based authentication (Admin & User) and JSON bulk data import.",
+      "Automated visual reporting of internal data structures using Graphviz."
+    ]
+  }
+},
+  {
+  "id": "biblioteca-digital",
+  "featured": false,
+  "category": "OOP & Fundamentals",
+  "repo_url": "https://github.com/Jager-02/biblioteca_digital",
+  "technologies": ["Python", "OOP", "CLI"],
+  "es": {
+    "title": "Biblioteca Digital (POO)",
+    "short_description": "Sistema de gestión de recursos digitales por consola en Python, diseñado con programación orientada a objetos y arquitectura modular.",
+    "description": "Aplicación de línea de comandos para administrar una biblioteca de recursos digitales (libros, revistas y videos). El proyecto está estructurado de forma modular separando los menús, la lógica principal y los modelos de datos, aplicando herencia y polimorfismo a partir de una clase base de recurso.",
+    "highlights": [
+      "Diseño orientado a objetos con jerarquía de herencia (Recurso -> Libro, Revista, Video).",
+      "Arquitectura modular que separa la interfaz de consola (menus.py) de la lógica de negocio.",
+      "Código limpio, ligero y fácil de extender para nuevos tipos de recursos digitales."
+    ]
+  },
+  "en": {
+    "title": "Digital Library (OOP)",
+    "short_description": "Console-based digital resource management system in Python, built with object-oriented programming and a modular architecture.",
+    "description": "Command-line application to manage a catalog of digital resources (books, magazines, and videos). The project is modularly structured to separate menus, core logic, and data models, applying inheritance and polymorphism from a base resource class.",
+    "highlights": [
+      "Object-oriented design with an inheritance hierarchy (Recurso -> Libro, Revista, Video).",
+      "Modular architecture separating the console interface (menus.py) from business logic.",
+      "Clean, lightweight codebase designed to easily support new digital resource types."
+    ]
+  }
+},
+{
+  "id": "lexer-analyzer",
+  "featured": false,
+  "category": "Compilers & Algorithms",
+  "repo_url": "https://github.com/Jager-02/lexer_analyzer",
+  "technologies": ["Python", "HTML", "Graphviz", "Automata Theory", "GUI"],
+  "es": {
+    "title": "Analizador Léxico y Sintáctico (LFP)",
+    "short_description": "Herramienta en Python para el análisis léxico y sintáctico de lenguajes propios, con generación automática de reportes HTML y grafos de tokens.",
+    "description": "Suite de dos aplicaciones desarrolladas desde cero en Python para procesar archivos fuente (.code y .lfp). El primer módulo realiza análisis léxico con interfaz gráfica, exportación de tablas de tokens y errores a HTML y renderizado de grafos. El segundo módulo amplía la arquitectura integrando un analizador sintáctico para validar gramáticas y reportar errores estructurales.",
+    "highlights": [
+      "Implementación manual de autómatas finitos para reconocimiento de tokens y manejo de errores.",
+      "Generación automatizada de reportes de tokens y errores léxicos/sintácticos en HTML.",
+      "Visualización gráfica de grafos y documentación técnica/de usuario completa."
+    ]
+  },
+  "en": {
+    "title": "Lexer & Syntax Analyzer (LFP)",
+    "short_description": "Python-based tool for lexical and syntactic analysis of custom languages, featuring automated HTML reporting and graph visualization.",
+    "description": "A two-part Python suite built from scratch to process custom source files (.code and .lfp). The first module performs lexical analysis with a GUI, exports token and error tables to HTML, and renders graphs. The second module extends the architecture with a syntax analyzer to validate grammar rules and catch structural errors.",
+    "highlights": [
+      "Manual implementation of finite automata for token recognition and error recovery.",
+      "Automated generation of HTML reports for tokens and lexical/syntactic errors.",
+      "Graph visualization outputs accompanied by technical and user manuals."
+    ]
+  }
+}
+]

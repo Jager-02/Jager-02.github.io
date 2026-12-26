@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "name": "Diego Cuestas",
+    "brand": "DIEGO",
+    "initials": "DC",
+    "location": "Guatemala, Guatemala",
+    "email": "cuestas.dev@gmail.com",
+    "github": "https://github.com/Jager-02",
+    "linkedin": "https://www.linkedin.com/in/cuestas/",
+    "cv_es": "docs/CV_Diego_Cuestas_ES.pdf",
+    "cv_en": "docs/CV_Diego_Cuestas_EN.pdf"
+  },
+  "es": {
+    "nav_home": "Inicio",
+    "nav_services": "Servicios",
+    "nav_experience": "Experiencia",
+    "nav_stack": "Stack",
+    "nav_portfolio": "Portafolio",
+    "nav_contact": "Contacto",
+    "hero_hello": "Hola!",
+    "hero_title": "Soy <span class=\"text-orange\">Diego</span>,<br>Data Analyst & Developer",
+    "hero_quote": "Transformando datos en decisiones y requerimientos complejos en software escalable.",
+    "btn_portfolio": "Portafolio ↗",
+    "btn_hire": "Hire me",
+    "hero_sub": "Data Analytics, BI & Software",
+    "srv_title": "Mis <span class=\"text-orange\">Servicios</span>",
+    "srv_desc": "Soluciones enfocadas en análisis de datos, ingeniería de datos y desarrollo de software a medida.",
+    "srv1_title": "Análisis de Datos & BI",
+    "srv1_sub": "Dashboards & Estadística",
+    "srv1_desc": "Python (Pandas, Scikit-learn), SQL y Power BI para descubrir patrones y apoyar decisiones.",
+    "srv2_title": "Ingeniería de Datos & SQL",
+    "srv2_sub": "Pipelines ETL & Bases de Datos",
+    "srv2_desc": "Extracción, limpieza, modelado de datos y pipelines reproducibles con Python, SQL y Parquet.",
+    "srv3_title": "Desarrollo de Software",
+    "srv3_sub": "Apps Web & APIs",
+    "srv3_desc": "Construcción de sistemas web, compiladores y APIs con Django, PHP, C# y Docker.",
+    "exp_title": "Mi <span class=\"text-orange\">Experiencia</span>",
+    "experiences": [
+      {
+        "company": "Gasolineras UNO (Grupo Corino)",
+        "date": "Ago 2026 - Oct 2026",
+        "role": "Especialista de Soporte Técnico SS",
+        "description": "Soporte técnico remoto y regional para tiendas de conveniencia (Shell Select, Pronto) en Centroamérica.",
+        "dotStyle": "orange"
+      },
+      {
+        "company": "Colegio Mesoamericano",
+        "date": "May 2023 - Jun 2026",
+        "role": "Encargado IT y Docente de Tecnología",
+        "description": "Administración de red, firewall y sitio web; enseñanza de Python, C++ y robótica con Arduino.",
+        "dotStyle": "dark"
+      },
+      {
+        "company": "USAC",
+        "date": "2020 - Actualidad",
+        "role": "Ingeniería en Ciencias y Sistemas",
+        "description": "Desarrollo de compiladores, simuladores de sistemas de archivos y proyectos de análisis de datos.",
+        "dotStyle": "orange"
+      }
+    ],
+    "why_title": "¿Por qué <span class=\"text-orange\">trabajar conmigo</span>?",
+    "why_desc": "Combino bases sólidas de ingeniería de software, análisis estadístico de datos y soporte técnico en entornos reales para entregar soluciones prácticas y medibles.",
+    "why_stat1": "Análisis y modelado",
+    "why_stat2": "Ingeniería de software",
+    "why_btn": "Contáctame",
+    "stack_title": "Mi <span class=\"text-orange\">Stack</span> & Habilidades",
+    "stack_desc": "Tecnologías y herramientas que utilizo para analizar datos, construir pipelines ETL y desarrollar software escalable.",
+    "stack_groups": [
+      {
+        "title": "Análisis de Datos & BI",
+        "icon": "📊",
+        "items": ["Python", "Pandas", "Scikit-learn", "SQL", "Power BI", "Excel", "Estadística"]
+      },
+      {
+        "title": "Desarrollo Web & Backend",
+        "icon": "💻",
+        "items": ["Django", "PHP", "C#", ".NET", "JavaScript", "React", "HTML/CSS", "APIs REST"]
+      },
+      {
+        "title": "Bases de Datos & Herramientas",
+        "icon": "🗄️",
+        "items": ["PostgreSQL", "SQL Server", "MySQL", "Parquet", "Docker", "Git", "Linux"]
+      }
+    ],
+    "port_title": "Explora mi<br><span class=\"text-orange\">Portafolio</span>",
+    "see_all": "Ver GitHub",
+    "testi_title": "Resultados que<br><span class=\"text-orange\">hablan por mí</span>",
+    "testi_desc": "Enfoque práctico en calidad de código, análisis riguroso de datos y documentación técnica clara.",
+    "t1_title": "Proyecto Académico USAC",
+    "t1_sub": "Ingeniería en Sistemas",
+    "t1_desc": "Arquitectura ordenada, pruebas completas y documentación clara en simuladores, sistemas web y compiladores.",
+    "t2_title": "Análisis & Pipelines de Datos",
+    "t2_sub": "Python, SQL & Machine Learning",
+    "t2_desc": "Transformación de datos crudos en modelos predictivos, tableros interactivos y reportes accionables.",
+    "cta_title": "¿Tienes una idea o proyecto?<br><span class=\"text-orange\">Hablemos</span>",
+    "email_ph": "Ingresa tu correo electrónico",
+    "btn_send": "Enviar",
+    "b1": "★ Enfoque en resultados",
+    "b2": "📊 Análisis de datos",
+    "b3": "✓ Código limpio",
+    "footer_connect": "Conectemos",
+    "footer_desc": "Portafolio de análisis de datos, ingeniería de datos y desarrollo de software.",
+    "footer_nav": "Navegación",
+    "footer_copy": "© 2026 Diego Cuestas. Todos los derechos reservados.",
+    "footer_host": "Alojado en GitHub Pages"
+  },
+  "en": {
+    "nav_home": "Home",
+    "nav_services": "Services",
+    "nav_experience": "Experience",
+    "nav_stack": "Stack",
+    "nav_portfolio": "Portfolio",
+    "nav_contact": "Contact",
+    "hero_hello": "Hello!",
+    "hero_title": "I'm <span class=\"text-orange\">Diego</span>,<br>Data Analyst & Developer",
+    "hero_quote": "Turning raw data into decisions and complex requirements into scalable software.",
+    "btn_portfolio": "Portfolio ↗",
+    "btn_hire": "Hire me",
+    "hero_sub": "Data Analytics, BI & Software",
+    "srv_title": "My <span class=\"text-orange\">Services</span>",
+    "srv_desc": "Solutions focused on data analytics, data engineering, and custom software development.",
+    "srv1_title": "Data Analytics & BI",
+    "srv1_sub": "Dashboards & Statistics",
+    "srv1_desc": "Python (Pandas, Scikit-learn), SQL, and Power BI to uncover insights and drive decisions.",
+    "srv2_title": "Data Engineering & SQL",
+    "srv2_sub": "ETL Pipelines & Databases",
+    "srv2_desc": "Data extraction, cleaning, modeling, and reproducible pipelines with Python, SQL, and Parquet.",
+    "srv3_title": "Software Development",
+    "srv3_sub": "Web Apps & APIs",
+    "srv3_desc": "Building web systems, compilers, and APIs using Django, PHP, C#, and Docker.",
+    "exp_title": "My <span class=\"text-orange\">Work Experience</span>",
+    "experiences": [
+      {
+        "company": "Gasolineras UNO (Grupo Corino)",
+        "date": "Aug 2026 - Oct 2026",
+        "role": "Technical Support Specialist SS",
+        "description": "Remote and regional technical support for convenience store chains (Shell Select, Pronto) across Central America.",
+        "dotStyle": "orange"
+      },
+      {
+        "company": "Colegio Mesoamericano",
+        "date": "May 2023 - Jun 2026",
+        "role": "IT Administrator & Tech Instructor",
+        "description": "Network, firewall, and website management; taught Python, C++, and Arduino robotics.",
+        "dotStyle": "dark"
+      },
+      {
+        "company": "USAC",
+        "date": "2020 - Present",
+        "role": "Systems Engineering Student",
+        "description": "Built compilers, file system simulators, and data analysis projects.",
+        "dotStyle": "orange"
+      }
+    ],
+    "why_title": "Why <span class=\"text-orange\">Hire me</span>?",
+    "why_desc": "I combine strong software engineering fundamentals, statistical data analysis, and real-world IT support to deliver practical, measurable solutions.",
+    "why_stat1": "Analytics & modeling",
+    "why_stat2": "Software engineering",
+    "why_btn": "Hire me",
+    "stack_title": "My <span class=\"text-orange\">Stack</span> & Skills",
+    "stack_desc": "Technologies and tools I use to analyze data, build ETL pipelines, and develop scalable software.",
+    "stack_groups": [
+      {
+        "title": "Data Analytics & BI",
+        "icon": "📊",
+        "items": ["Python", "Pandas", "Scikit-learn", "SQL", "Power BI", "Excel", "Statistics"]
+      },
+      {
+        "title": "Web & Backend Development",
+        "icon": "💻",
+        "items": ["Django", "PHP", "C#", ".NET", "JavaScript", "React", "HTML/CSS", "REST APIs"]
+      },
+      {
+        "title": "Databases & Tools",
+        "icon": "🗄️",
+        "items": ["PostgreSQL", "SQL Server", "MySQL", "Parquet", "Docker", "Git", "Linux"]
+      }
+    ],
+    "port_title": "Explore my<br><span class=\"text-orange\">Portfolio</span>",
+    "see_all": "See GitHub",
+    "testi_title": "Results That<br><span class=\"text-orange\">Speak for Me</span>",
+    "testi_desc": "Practical focus on clean code, rigorous data analysis, and clear technical documentation.",
+    "t1_title": "USAC Academic Project",
+    "t1_sub": "Systems Engineering",
+    "t1_desc": "Structured architecture, thorough testing, and clear documentation in simulators, web apps, and compilers.",
+    "t2_title": "Data Analysis & Pipelines",
+    "t2_sub": "Python, SQL & Machine Learning",
+    "t2_desc": "Turning raw datasets into predictive models, interactive dashboards, and actionable insights.",
+    "cta_title": "Have an Awesome Project Idea?<br><span class=\"text-orange\">Let’s Discuss</span>",
+    "email_ph": "Enter Email Address",
+    "btn_send": "Send",
+    "b1": "★ Results-driven",
+    "b2": "📊 Data analytics",
+    "b3": "✓ Clean Code",
+    "footer_connect": "Let's Connect",
+    "footer_desc": "Portfolio showcasing data analytics, data engineering, and software development.",
+    "footer_nav": "Navigation",
+    "footer_copy": "© 2026 Diego Cuestas. All rights reserved.",
+    "footer_host": "Hosted on GitHub Pages"
+  }
+}
