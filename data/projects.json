@@ -5,7 +5,7 @@
   "category": "Full-Stack Web",
   "repo_url": "https://github.com/Jager-02/pixel_art_web_studio",
   "demo_url": "https://ipcart-studio.onrender.com",
-  "image": "img/PixelArt.png",
+  "image": "img/PixelArt.jpeg",
   "technologies": ["Python", "Django", "HTML", "CSS", "JavaScript", "Docker", "XML", "Render"],
   "es": {
     "title": "Pixel Art Web Studio",
@@ -15,7 +15,8 @@
       "Arquitectura full-stack desacoplada con backend de lógica propia (matriz dispersa y controladores XML) y frontend web en Django con vistas por rol.",
       "Funcionalidades completas de usuario y administrador: galería, creación/edición de pixel art, carga masiva XML, estadísticas y sección de ayuda.",
       "Contenerización y despliegue listos para producción con Dockerfile, start.sh y configuración de render.yaml."
-    ]
+    ],
+    "demo_note": "Alojado en Render. Si lleva inactivo un tiempo, puede tardar entre 30 y 60 segundos en encender."
   },
   "en": {
     "title": "Pixel Art Web Studio",
@@ -25,7 +26,8 @@
       "Decoupled full-stack architecture pairing a custom Python backend (sparse matrix and XML controllers) with a role-based Django web frontend.",
       "End-to-end user and admin workflows: gallery browsing, pixel art creation/editing, bulk XML upload, statistics, and built-in help pages.",
       "Production-ready containerization and deployment setup via Dockerfile, start.sh, and render.yaml."
-    ]
+    ],
+    "demo_note": "Hosted on Render. If inactive, the server may take 30–60 seconds to wake up."
   }
 },
   {
@@ -71,7 +73,8 @@
       "Pipeline ETL reproducible multi-fuente (API-Football, UEFA y Kaggle) con limpieza, deduplicación, mapeo de IDs de equipos y almacenamiento en CSV/Parquet.",
       "Ingeniería de características pre-partido (sistema Elo, forma reciente y métricas de jornada) junto con entrenamiento y validación en holdout de un modelo de Poisson (joblib).",
       "Simulador de clasificación Top 8 y dashboard interactivo en Streamlit con scripts de actualización automática para la temporada 2026/27."
-    ]
+    ],
+    "demo_note": "Desplegado en Streamlit. La primera carga puede tardar unos segundos mientras despierta el servidor."
   },
   "en": {
     "title": "Champions League Predictor 2026/27",
@@ -81,7 +84,8 @@
       "Reproducible multi-source ETL pipeline (API-Football, UEFA, Kaggle) with deduplication, team ID mapping, and CSV/Parquet storage.",
       "Pre-match feature engineering (Elo rating state, recent form, and matchday metadata) paired with holdout-validated Poisson modeling (joblib).",
       "Top 8 qualification simulator and interactive Streamlit dashboard with automated prediction update workflows for the 2026/27 season."
-    ]
+    ],
+    "demo_note": "Deployed on Streamlit. Initial load may take a few seconds while the app wakes up."
   }
 },
   {
@@ -89,6 +93,8 @@
   "featured": true,
   "category": "Compilers & Systems",
   "repo_url": "https://github.com/Jager-02/golampi_compiler",
+  "demo_url": "https://golampi-compiler.onrender.com",
+  "image": "img/golampi.jpeg",
   "technologies": ["PHP", "ANTLR 4.13.2", "ARM64 Assembly", "Composer", "HTML", "CSS", "JavaScript"],
   "es": {
     "title": "Golampi Compiler (ARM64)",
@@ -98,7 +104,8 @@
       "Pipeline de compilación completo y modular (Lexer/Parser → Semántico → Codegen ARM64) aplicando el patrón Visitor.",
       "Traducción de expresiones, control de flujo, funciones y arreglos 1D/N-dimensionales a ensamblador ARM64 real.",
       "Manejo de errores desacoplado con listeners personalizados en ANTLR4 e interfaz web integrada vía API en PHP."
-    ]
+    ],
+    "demo_note": "Alojado en Render. Si lleva inactivo un tiempo, puede tardar entre 30 y 60 segundos en encender."
   },
   "en": {
     "title": "Golampi Compiler (ARM64)",
@@ -108,14 +115,16 @@
       "Complete, modular compilation pipeline (Lexer/Parser → Semantic → ARM64 Codegen) built with the Visitor pattern.",
       "Low-level ARM64 assembly translation for expressions, control flow, functions, and 1D/N-dimensional arrays.",
       "Decoupled error handling via custom ANTLR4 listeners and an integrated web interface powered by a PHP API."
-    ]
+    ],
+    "demo_note": "Hosted on Render. If inactive, the server may take 30–60 seconds to wake up."
   }
 },
   {
   "id": "email-sender",
-  "featured": false,
+  "featured": true,
   "category": "Automation & Scripting",
   "repo_url": "https://github.com/Jager-02/email_sender",
+  "image": "img/email_sender.png",
   "technologies": ["Python", "pandas", "openpyxl", "tkinter", "smtplib", "python-dotenv", "HTML"],
   "es": {
     "title": "Notificador Académico Automatizado",
@@ -140,7 +149,7 @@
 },
   {
   "id": "golampi-interpreter",
-  "featured": true,
+  "featured": false,
   "category": "Compilers & Web IDE",
   "repo_url": "https://github.com/Jager-02/golampi_interpreter",
   "technologies": ["PHP", "ANTLR4", "Composer", "HTML/JS", "REST API", "Compilers"],
@@ -197,6 +206,8 @@
   "featured": true,
   "category": "Desktop Apps & Data Structures",
   "repo_url": "https://github.com/Jager-02/autogestpro",
+  "demo_url": "",
+  "image": "img/AutoGestPro.jpeg",
   "technologies": ["C#", ".NET", "GTK#", "JSON", "Graphviz", "Data Structures", "Blockchain"],
   "es": {
     "title": "AutoGestPro — Sistema de Gestión para Taller Mecánico",
@@ -224,6 +235,7 @@
   "featured": false,
   "category": "OOP & Fundamentals",
   "repo_url": "https://github.com/Jager-02/biblioteca_digital",
+  "image": "img/biblioteca.jpeg",
   "technologies": ["Python", "OOP", "CLI"],
   "es": {
     "title": "Biblioteca Digital (POO)",
