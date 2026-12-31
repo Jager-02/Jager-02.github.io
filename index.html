@@ -604,6 +604,29 @@
       border-radius: 999px;
     }
 
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      letter-spacing: 0.2px;
+    }
+
+    .status-badge.in_progress {
+      background: #FFF7ED;
+      color: #C2410C;
+      border: 1px solid #FDBA74;
+    }
+
+    .status-badge.updating {
+      background: #ECFDF5;
+      color: #047857;
+      border: 1px solid #6EE7B7;
+    }
+
     .portfolio-card h3 { font-size: 1.35rem; font-weight: 800; color: var(--dark); margin-bottom: 0.45rem; line-height: 1.25; }
     .portfolio-card p { font-size: 0.93rem; color: var(--muted); line-height: 1.5; }
 
@@ -1337,8 +1360,6 @@
 
         <div class="modal-demo-note" id="modalDemoNote" style="display:none;"></div>
         <div class="modal-actions" id="modalActions"></div>
-
-        <div class="modal-actions" id="modalActions"></div>
       </div>
     </div>
   </div>
@@ -1473,6 +1494,23 @@
     const projectModal = document.getElementById('projectModal');
     const modalCloseBtn = document.getElementById('modalCloseBtn');
 
+    function getStatusBadge(status) {
+      if (!status) return '';
+      const labels = {
+        in_progress: {
+          es: 'En progreso',
+          en: 'In progress'
+        },
+        updating: {
+          es: 'En constante actualización',
+          en: 'Continuously updated'
+        }
+      };
+      const entry = labels[status];
+      if (!entry) return '';
+      return `<span class="status-badge ${status}">${entry[currentLang] || entry.es}</span>`;
+    }
+
     function openProjectModal(project) {
       const text = project[currentLang] || project.es;
       const cover = document.getElementById('modalCover');
@@ -1506,13 +1544,14 @@
 
       document.getElementById('modalTechTitle').textContent =
         currentLang === 'es' ? 'Tecnologías' : 'Technologies';
-      document.getElementById('modalTags').innerHTML = (project.technologies || [])
-        .map(t => `<span class="card-tag">${t}</span>`).join('');
+      document.getElementById('modalTags').innerHTML =
+        getStatusBadge(project.status) +
+        (project.technologies || []).map(t => `<span class="card-tag">${t}</span>`).join('');
 
       const demoNoteEl = document.getElementById('modalDemoNote');
       if (text.demo_note) {
         demoNoteEl.style.display = 'flex';
-        demoNoteEl.innerHTML = `<span> </span><div>${text.demo_note}</div>`;
+        demoNoteEl.innerHTML = `<span>⏱️</span><div>${text.demo_note}</div>`;
       } else {
         demoNoteEl.style.display = 'none';
         demoNoteEl.innerHTML = '';
@@ -1573,7 +1612,15 @@
         ? projectsData
         : projectsData.filter(p => p.category === activeFilter);
 
-      const sorted = [...filtered].sort((a, b) => (b.featured === true ? 1 : 0) - (a.featured === true ? 1 : 0));
+      const sorted = [...filtered].sort((a, b) => {
+        const featA = a.featured === true ? 0 : 1;
+        const featB = b.featured === true ? 0 : 1;
+        if (featA !== featB) return featA - featB;
+
+        const prioA = typeof a.priority === 'number' ? a.priority : 999;
+        const prioB = typeof b.priority === 'number' ? b.priority : 999;
+        return prioA - prioB;
+      });
       const limit = 3;
       const visible = showAllProjects ? sorted : sorted.slice(0, limit);
 
@@ -1591,7 +1638,10 @@
               <div class="circle-arrow-orange-outline">↗</div>
             </div>
             <div class="card-body">
-              <div class="card-tags">${tagsHtml}</div>
+              <div class="card-tags">
+                ${getStatusBadge(p.status)}
+                ${tagsHtml}
+              </div>
               <h3>${text.title}</h3>
               <p>${text.short_description || text.description}</p>
             </div>

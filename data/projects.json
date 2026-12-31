@@ -2,6 +2,7 @@
   {
   "id": "pixel-art-web-studio",
   "featured": true,
+  "priority": 4,
   "category": "Full-Stack Web",
   "repo_url": "https://github.com/Jager-02/pixel_art_web_studio",
   "demo_url": "https://ipcart-studio.onrender.com",
@@ -60,10 +61,12 @@
   {
   "id": "champions-league-predictor",
   "featured": true,
+  "priority": 2,
   "category": "Data Science & Machine Learning",
   "repo_url": "https://github.com/Jager-02/champions-league-predictor-2026-27",
   "demo_url": "https://ucl-predictor-2026-27.streamlit.app/",
   "image": "img/champions.jpeg",
+  "status": "updating",
   "technologies": ["Python", "Streamlit", "pandas", "scikit-learn", "joblib", "Parquet", "API-Football"],
   "es": {
     "title": "Champions League Predictor 2026/27",
@@ -91,6 +94,7 @@
   {
   "id": "golampi-compiler",
   "featured": true,
+  "priority": 3,
   "category": "Compilers & Systems",
   "repo_url": "https://github.com/Jager-02/golampi_compiler",
   "demo_url": "https://golampi-compiler.onrender.com",
@@ -124,7 +128,7 @@
   "featured": true,
   "category": "Automation & Scripting",
   "repo_url": "https://github.com/Jager-02/email_sender",
-  "image": "img/email_sender.png",
+  "image": "img/email_sender.jpeg",
   "technologies": ["Python", "pandas", "openpyxl", "tkinter", "smtplib", "python-dotenv", "HTML"],
   "es": {
     "title": "Notificador Académico Automatizado",
@@ -282,6 +286,37 @@
       "Manual implementation of finite automata for token recognition and error recovery.",
       "Automated generation of HTML reports for tokens and lexical/syntactic errors.",
       "Graph visualization outputs accompanied by technical and user manuals."
+    ]
+  }
+},
+{
+  "id": "credit-risk-scoring",
+  "featured": true,
+  "priority": 1,
+  "category": "Data Science & ML",
+  "repo_url": "https://github.com/Jager-02/credit_risk_scoring",
+  "technologies": ["Python", "Jupyter", "pandas", "EDA", "Data Cleaning", "Visualization", "Credit Risk"],
+  "demo_url": "",
+  "image": "img/risk_scoring.jpeg",
+  "status": "in_progress",
+  "es": {
+    "title": "Credit Risk Scoring — Análisis de Riesgo Crediticio",
+    "short_description": "Proyecto de ciencia de datos en desarrollo enfocado en limpieza de datos, análisis exploratorio (EDA) e insights de negocio sobre riesgo de impago crediticio.",
+    "description": "Proyecto end-to-end de scoring de riesgo crediticio actualmente en fase de desarrollo. Hasta el momento incluye el pipeline de limpieza de datos (01_data_cleaning.ipynb) y un análisis exploratorio orientado a negocio (02_eda_business_insights.ipynb) con visualizaciones sobre distribución de la variable objetivo, tasas de default por edad/ingreso, utilización de crédito, líneas de crédito y matriz de correlación. Próxima etapa: ingeniería de características y modelado predictivo.",
+    "highlights": [
+      "Fase 1 completada: limpieza y preparación del dataset en Jupyter Notebook (01_data_cleaning.ipynb).",
+      "Fase 2 completada: EDA orientado a negocio (02_eda_business_insights.ipynb) con 5 visualizaciones clave de riesgo de impago.",
+      "En desarrollo: ingeniería de características, entrenamiento de modelos de clasificación y evaluación de métricas de riesgo."
+    ]
+  },
+  "en": {
+    "title": "Credit Risk Scoring — Default Analysis",
+    "short_description": "Data science project in progress focused on data cleaning, exploratory data analysis (EDA), and business insights on credit default risk.",
+    "description": "End-to-end credit risk scoring project currently under active development. It currently includes a data cleaning pipeline (01_data_cleaning.ipynb) and business-oriented exploratory data analysis (02_eda_business_insights.ipynb) with visualizations covering target distribution, default rates by age/income, credit utilization, credit lines, and correlation analysis. Next phase: feature engineering and predictive modeling.",
+    "highlights": [
+      "Phase 1 completed: data cleaning and preprocessing notebook (01_data_cleaning.ipynb).",
+      "Phase 2 completed: business-focused EDA (02_eda_business_insights.ipynb) with 5 key default risk visualizations.",
+      "In progress: feature engineering, classification model training, and risk metric evaluation."
     ]
   }
 }
