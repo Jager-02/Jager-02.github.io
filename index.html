@@ -1579,6 +1579,24 @@
 
       projectModal.classList.add('open');
       document.body.style.overflow = 'hidden';
+
+      // Registrar qué proyecto abrió el usuario
+      trackEvent('project_view', {
+        project_id: project.id,
+        project_title: (project.es && project.es.title) || text.title,
+        project_category: project.category || ''
+      });
+
+      // Registrar clics a Demo o Repositorio dentro del modal
+      document.getElementById('modalActions').querySelectorAll('a').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const isDemo = btn.href === project.demo_url;
+          trackEvent('project_link_click', {
+            project_id: project.id,
+            link_type: isDemo ? 'demo' : 'repo'
+          });
+        });
+      });
     }
 
     function closeProjectModal() {
@@ -1749,6 +1767,7 @@
         });
 
         if (res.ok) {
+          trackEvent('contact_form_submit', { language: currentLang });
           formStatus.style.color = '#0F766E';
           formStatus.textContent = currentLang === 'es'
             ? '¡Gracias! Recibí tu correo y te responderé pronto.'
@@ -1764,6 +1783,42 @@
           : 'Something went wrong. Feel free to email cuestas.dev@gmail.com';
       } finally {
         ctaSubmitBtn.disabled = false;
+      }
+    });
+
+    // Helper seguro para enviar eventos a Google Analytics 4
+    function trackEvent(eventName, params = {}) {
+      if (typeof gtag === 'function') {
+        gtag('event', eventName, params);
+      }
+    }
+
+    // 1. Descarga de CV (detecta si fue en ES o EN)
+    const cvDownloadEl = document.getElementById('downloadCvBtn');
+    if (cvDownloadEl) {
+      cvDownloadEl.addEventListener('click', () => {
+        trackEvent('cv_download', {
+          language: currentLang,
+          file_name: cvDownloadEl.getAttribute('href') || ''
+        });
+      });
+    }
+
+    // 2. Clics a LinkedIn (botón principal y footer)
+    document.querySelectorAll('a[href*="linkedin.com"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const location = link.closest('footer') ? 'footer' : 'why_hire_me';
+        trackEvent('linkedin_click', { link_location: location });
+      });
+    });
+
+    // 3. Clics a GitHub (perfil general)
+    ['seeAllGithub', 'footerGithubBtn', 'footerGithubLink'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', () => {
+          trackEvent('github_click', { link_location: id });
+        });
       }
     });
 
